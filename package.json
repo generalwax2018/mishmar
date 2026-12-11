@@ -37,7 +37,7 @@
   "dependencies": {
     "@hebcal/core": "^6.16.0",
     "express": "^5.3.0",
-    "helmet": "^8.3.0",
+    "helmet": "^8.3.1",
     "leaflet": "^1.9.4",
     "multer": "^2.5.0",
     "qrcode-generator": "^2.0.4",
